@@ -8,7 +8,7 @@
 
 ## 使用
 
-把仓库下载并解压，将包含 `SKILL.md`、`agents/` 和 `references/` 的目录命名为 `nanson-research-workflow`，放入本机 Codex 的技能目录。在新会话中输入 `$nanson-research-workflow` 加上当前任务。
+把仓库下载并解压，将包含 `SKILL.md`、`agents/`、`references/` 和 `scripts/` 的目录命名为 `nanson-research-workflow`，放入本机 Codex 的技能目录。在新会话中输入 `$nanson-research-workflow` 加上当前任务。
 
 | 你可以这样问 | 对应指南 |
 |---|---|
@@ -17,6 +17,13 @@
 | 这张图放进双栏以后读不清，请沿用原来的绘图脚本修改。 | [图件与交接](references/figures.md) |
 | 只精修结果的第二段，保持篇幅，给中英文对照。 | [学术写作](references/writing.md) |
 | 站在外审角度，哪一条意见必须补分析，哪一条收缩结论就能解决？ | [审稿和返修](references/review.md) |
+
+## 四项专项检查
+
+- [文献证据](references/evidence.md) 把论文的具体判断与原文、图表、适用条件对上。
+- [模型与验证](references/models.md) 从一个样本讲清模型，再检查训练划分、特征贡献、网络边权和情景假设。
+- [复现与数字核对](references/replication.md) 追踪需要重算的步骤，附带一个只读的 [CSV 数字核对工具](scripts/check_claims.py)，可选用 Python 3.9 及以上版本。
+- [编辑与校样](references/production.md) 分别检查论文图表、可编辑幻灯片、引文域、电子表格和离线报告。
 
 ## 一个例子
 

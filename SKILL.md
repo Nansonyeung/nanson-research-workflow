@@ -40,4 +40,11 @@ description: 按 Nanson 的科研协作习惯推进实证研究。用于从材�
 - [论文构建与逐段改写](references/writing.md) 处理中文或英文稿、章节组织、去防御性表达和压缩。
 - [评审、返修与投稿](references/review.md) 处理编辑初筛、同行评审、回复信和最后核验。
 
+## 遇到具体难点再深入
+
+- 对标论文、Zotero、综述和逐条引文核验 → [文献证据](references/evidence.md)。
+- 需要学懂或比较模型、训练与解释、网络和模拟 → [模型与验证](references/models.md)。
+- 需要增量重跑、检查程序或把稿件数字与结果表比对 → [复现与数字核对](references/replication.md)，可选用本地 Python 核对工具。
+- 需要 Word、PPT、Excel、PDF 或独立 HTML 成品 → [编辑与校样](references/production.md)。
+
 跨阶段时从当前最影响结论的环节切入。只在需要时转到下一份指南。沿用本项目明确的格式、工具和参数，不把其他项目的阈值、期刊习惯或单次要求当成默认值。对外分享、提交、删除和发布按本轮授权范围执行。
